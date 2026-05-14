@@ -1,3 +1,16 @@
 <resources>
-    <string name="app_name">LB5</string>
+    <string name="app_name">Поиск рейсов</string>
+    <string name="hint_airport">Код IATA или название аэропорта</string>
+    <string name="title_all_airports">Все аэропорты</string>
+    <string name="title_all_panel">Все</string>
+    <string name="action_find">Найти</string>
+    <string name="favorites_title">Избранное</string>
+    <string name="flights_title">Рейсы</string>
+    <string name="pick_airport_title">Поиск</string>
+    <string name="empty_favorites">Нет избранных направлений</string>
+    <string name="event_not_found">Ничего не найдено</string>
+    <string name="empty_flights">Рейсов не найдено</string>
+    <string name="empty_default">Нет данных</string>
+    <string name="action_remove_favorite">Удалить из избранного</string>
+    <string name="action_favorite">Избранное</string>
 </resources>
